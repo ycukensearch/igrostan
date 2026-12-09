@@ -871,7 +871,7 @@ function drawOverlay(){
 
     ctx.fillStyle = 'rgba(255,160,90,0.95)';
     ctx.font = 'bold ' + (small ? 14 : 16) + 'px -apple-system, "Segoe UI", Roboto, sans-serif';
-    ctx.fillText('Бабайка не дремлет — она всегда за спиной!', cx, H * 0.48);
+    ctx.fillText('Бабайка не дремлет — он всегда за спиной!', cx, H * 0.48);
 
     // кнопка
     const bw = small ? 190 : 240, bh = small ? 50 : 58;
@@ -894,7 +894,7 @@ function drawOverlay(){
   else if (state === 'dead'){
     ctx.fillStyle = '#ff3b4e';
     ctx.font = 'bold ' + (small ? 28 : 42) + 'px -apple-system, "Segoe UI", Roboto, sans-serif';
-    ctx.fillText('БАБАЙКА ПОЙМАЛА!', cx, H * 0.32);
+    ctx.fillText('БАБАЙКА ПОЙМАЛ ТЕБЯ!', cx, H * 0.32);
 
     ctx.fillStyle = 'rgba(255,255,255,0.8)';
     ctx.font = (small ? 15 : 18) + 'px -apple-system, "Segoe UI", Roboto, sans-serif';
@@ -923,7 +923,7 @@ function drawOverlay(){
 
     ctx.fillStyle = 'rgba(255,255,255,0.85)';
     ctx.font = (small ? 15 : 18) + 'px -apple-system, "Segoe UI", Roboto, sans-serif';
-    ctx.fillText('Бабайка осталась позади.', cx, H * 0.41);
+    ctx.fillText('Бабайка остался позади.', cx, H * 0.41);
     ctx.fillStyle = '#ffd24a';
     ctx.font = 'bold ' + (small ? 16 : 19) + 'px -apple-system, "Segoe UI", Roboto, sans-serif';
     ctx.fillText('Время: ' + runTime.toFixed(1) + ' с', cx, H * 0.49);
